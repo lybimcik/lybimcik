@@ -1,27 +1,42 @@
-<picture>
-  <img src="./assets/profile-banner.png" alt="lybimcik — GitHub profile banner" width="100%">
-</picture>
+<p align="center">
+  <img src="./assets/profile-banner.png" alt="LYBIMCIK" width="100%">
+</p>
 
-## Обо мне
+## 🎯 About Me
 
-Я **lybimcik**. Работаю с проектами в VS Code, использую Git для истории изменений и осваиваю Linux.
+<table width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <img src="./assets/about-card.png" width="100%" alt="lybimcik. Редактор: VS Code. Контроль версий: Git и GitHub. Среда: Windows и Linux. Сейчас изучаю работу с репозиториями и инструменты Linux.">
+    </td>
+    <td width="45%" valign="top">
+      <img src="./assets/desk-illustration.png" width="100%" alt="Иллюстрация рабочего места разработчика у окна в сумерках">
+    </td>
+  </tr>
+</table>
 
-```text
-Редактор     VS Code
-Контроль     Git · GitHub
-Среда        Windows · Linux
-```
+## 🔗 Connect With Me
 
-## Инструменты
+<p align="center">
+  <a href="https://github.com/lybimcik"><img src="https://img.shields.io/badge/GitHub-1F2637?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/lybimcik?tab=repositories"><img src="https://img.shields.io/badge/Repositories-285594?style=for-the-badge" alt="Репозитории"></a>
+  <a href="https://github.com/lybimcik#contribution-activity"><img src="https://img.shields.io/badge/Activity-6750A4?style=for-the-badge" alt="Активность"></a>
+</p>
 
-[![Visual Studio Code](https://img.shields.io/badge/VS_Code-2563A6?style=for-the-badge)](https://code.visualstudio.com/)
-[![Git](https://img.shields.io/badge/Git-C3432E?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-292D3E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-[![Linux](https://img.shields.io/badge/Linux-343246?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
-[![Windows](https://img.shields.io/badge/Windows-334D84?style=for-the-badge)](https://www.microsoft.com/windows/)
+## 🛠 Tech Stack
 
-## Проекты и активность
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux,bash&amp;theme=dark" alt="Git, GitHub, VS Code, Windows, Linux и Bash">
+</p>
 
-| [Репозитории](https://github.com/lybimcik?tab=repositories) | [График вкладов](https://github.com/lybimcik#contribution-activity) |
-| :--- | :--- |
-| Публичные проекты и исходный код | Коммиты и другая активность на GitHub |
+## 📊 GitHub Analytics
+
+[![Публичная активность, репозитории и подписчики lybimcik](./assets/github-analytics.png)](https://github.com/lybimcik#contribution-activity)
+
+[Актуальный график вкладов на GitHub](https://github.com/lybimcik#contribution-activity)
+
+## 🏆 GitHub Milestones
+
+<p align="center">
+  <a href="https://github.com/lybimcik/lybimcik"><img src="https://img.shields.io/badge/Profile_README-Published-6750A4?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Profile README опубликован"></a>
+</p>
